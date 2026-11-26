@@ -23,7 +23,7 @@ Explore some of my featured work:
 
 ## 🌐 Live Portfolio
 
-Visit the live site: [https://belay-portfolio-site.vercel.app](https://belay-portfolio-site.vercel.app/.)
+Visit the live site: [https://belaydessie.vercel.app/.)
 
 ## 📬 Contact
 
